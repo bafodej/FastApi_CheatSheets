@@ -4,6 +4,7 @@
 ```bash
 pip install "fastapi[all]" uvicorn
 uvicorn main:app --reload  # Lancer
+uvicorn app.main:app --reload
 ```
 
 ## Application de base
